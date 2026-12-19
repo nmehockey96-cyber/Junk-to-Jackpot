@@ -1,0 +1,12 @@
+# Built place files (make them with `rojo build`, don't commit them)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+sourcemap.json
